@@ -1,0 +1,280 @@
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#f5f7f7;
+color:#333;
+overflow-x:hidden;
+animation:fadeUp 0.8s ease;
+}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+animation:fadeDown 0.8s ease;
+}
+
+header h2{
+color:#0077b6;
+}
+
+/* MENU */
+ul{
+display:flex;
+list-style:none;
+background-color:whitesmoke;
+animation:fadeRight 0.8s ease;
+}
+
+ul li{
+padding:16px;
+transition:0.3s;
+}
+
+ul li:hover{
+background-color:lightblue;
+}
+
+ul li a{
+text-decoration:none;
+color:#555;
+font-weight:500;
+}
+
+ul li:hover a{
+color:white;
+}
+
+
+
+.back-btn a{
+  display:inline-block;
+  padding: 12px 20px;
+  background: #00a8cc;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  font-family: inherit;
+}
+
+.back-btn a:hover{
+  background: #0077b6;
+  transform: translateY(-3px);
+}
+
+.back-btn a:active{
+  transform: scale(0.96);
+}
+
+
+
+/* BUTONI DERGO */
+
+button[type="submit"]{
+  padding: 12px 25px;
+  background: #00a8cc;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+/* hover efekt */
+button[type="submit"]:hover{
+  background: #0077b6;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* klik efekt */
+button[type="submit"]:active{
+  transform: scale(0.96);
+}
+
+/* HERO */
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 60px;
+background:linear-gradient(to right,#e0f7fa,#ffffff);
+animation:fadeUp 0.8s ease;
+}
+
+.hero-text{
+width:50%;
+animation:slideLeft 0.8s ease;
+}
+
+.hero-text h1{
+font-size:40px;
+margin:15px 0;
+color:#0077b6;
+animation:fadeUp 1s ease;
+}
+
+.hero-img img{
+width:400px;
+border-radius:12px;
+animation:slideRight 0.8s ease;
+}
+
+/* SEKSIONET */
+.services{
+padding:80px 60px;
+text-align:center;
+animation:fadeUp 0.8s ease;
+}
+
+.services h2{
+color:#0077b6;
+margin-bottom:20px;
+}
+
+/* CARDS */
+.cards{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+flex:1;
+min-width:200px;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+transition:0.3s;
+animation:fadeUp 0.8s ease;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#0077b6;
+color:white;
+margin-top:40px;
+animation:fadeUp 0.8s ease;
+}
+
+
+
+.contact{
+  min-height: calc(100vh - 80px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* FORMULARI SI KARTË */
+form{
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+
+  animation:slideUp 0.8s ease;
+}
+
+/* INPUTE MË TË PASTRA */
+input, textarea{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  transition:0.3s ease;
+}
+
+input:focus, textarea:focus{
+  outline:none;
+  border-color:#00a8cc;
+  box-shadow:0 0 8px rgba(0,168,204,0.3);
+}
+
+
+/* ANIMACIONE (si te fizika) */
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes fadeDown{
+from{opacity:0;transform:translateY(-30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes fadeRight{
+from{opacity:0;transform:translateX(-30px);}
+to{opacity:1;transform:translateX(0);}
+}
+
+@keyframes slideLeft{
+from{opacity:0;transform:translateX(-50px);}
+to{opacity:1;transform:translateX(0);}
+}
+
+@keyframes slideRight{
+from{opacity:0;transform:translateX(50px);}
+to{opacity:1;transform:translateX(0);}
+}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+
+header{
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+ul{
+flex-direction:column;
+width:100%;
+}
+
+.hero{
+flex-direction:column;
+padding:40px 20px;
+text-align:center;
+}
+
+.hero-text{
+width:100%;
+}
+
+.hero-img img{
+width:100%;
+max-width:300px;
+}
+
+.cards{
+flex-direction:column;
+}
+}
